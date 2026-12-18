@@ -4,51 +4,51 @@ import SiteHeading from "../shared/site-heading";
 export const PROCESS_STEPS = [
   {
     id: 1,
-    title: "Set up your profile",
+    title: "Set up your business profile",
     description:
-      "Add your business name, what you do in your own words, where you work, and your hours. Your public shopfront is ready right away.",
+      "Add your business details, services, working areas and availability. Your professional business page is ready to share with customers.",
   },
   {
     id: 2,
-    title: "Create a service",
+    title: "Create your services",
     description:
-      "Name the service, set the price and duration, pick where it happens, and add any optional extras clients can tick.",
+      "Add your services, set pricing and durations, and include optional extras so customers can choose exactly what they need.",
   },
   {
     id: 3,
-    title: "Rief builds the quote",
+    title: "Generate professional quotes",
     description:
-      "Every service automatically becomes a clean, tear-off quote ticket with your branding and a clear total.",
+      "Turn your services into clear, itemised quotes with pricing, optional extras and your business details included.",
   },
   {
     id: 4,
-    title: "Share it anywhere",
+    title: "Share with your customers",
     description:
-      "Send the quote by link, WhatsApp, text message, email, or a printed QR code—from your phone between jobs.",
+      "Send your business page or individual quotes through WhatsApp, email, text message or a direct link.",
   },
   {
     id: 5,
-    title: "Client requests a time",
+    title: "Customers request a booking",
     description:
-      "Your client opens the link, ticks any extras, picks a preferred date and time, and sends the request — no sign-up required.",
+      "Customers open your link, review the quote, select any extras and choose their preferred date and time. No account required.",
   },
   {
     id: 6,
-    title: "You approve in one tap",
+    title: "Review and approve requests",
     description:
-      "Rief checks your calendar for clashes. Tap Approve, suggest another time, or decline.",
+      "Review incoming booking requests, check your availability and approve, decline or suggest another time.",
   },
   {
     id: 7,
-    title: "Both sides are booked",
+    title: "Confirm the job",
     description:
-      "The Job Thread completes with a tick, and both you and your client receive confirmation and an Add to calendar link.",
+      "Once approved, the booking is confirmed and the details are available for both you and your customer.",
   },
 ];
 
 export default function Process() {
   return (
-    <section id="process" className="py-16">
+    <section id="process" className="py-16 bg-sidebar">
       <Container>
         <SiteHeading
           title="From first enquiry to confirmed booking"

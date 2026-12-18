@@ -44,7 +44,7 @@ export const SERVICE_LOCATIONS = [
 
 export default function Services() {
   return (
-    <section className="py-16 bg-sidebar">
+    <section className="py-16">
       <Container>
         <div className="grid md:grid-cols-2 gap-8">
           <div>
