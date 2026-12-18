@@ -103,7 +103,12 @@ export default function Pricing() {
                   {plan.features.map((feature) => (
                     <li
                       key={feature}
-                      className="flex items-start gap-2 text-sm text-muted-foreground"
+                      className={cn(
+                        "flex items-start gap-2 text-sm",
+                        plan.featured
+                          ? "text-foreground"
+                          : "text-muted-foreground",
+                      )}
                     >
                       <Check
                         className={cn(

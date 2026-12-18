@@ -10,22 +10,22 @@ const COMPARISON_DATA = [
     description: "The traditional way of managing service enquiries.",
     icon: X,
     items: [
-      "Chasing property details and photos across WhatsApp threads",
-      "Writing quotes manually and calculating prices late at night",
-      "Losing track of enquiries, quotes and potential bookings",
-      "Paying marketplace fees and competing with other businesses",
+      "Managing customer enquiries across WhatsApp, calls and messages",
+      "Creating every quote manually instead of reusing existing services",
+      "Losing track of sent quotes, customer responses and upcoming jobs",
+      "Keeping customer details, pricing and bookings scattered across different tools",
     ],
     featured: false,
   },
   {
     title: "With Rief",
-    description: "A simpler way to manage quotes and bookings.",
+    description: "A simpler way to manage your services, quotes and bookings.",
     icon: Check,
     items: [
-      "Customers submit details, postcodes and photos through one form",
-      "Create and send itemised quotes in seconds from your phone",
-      "Keep enquiries, quotes and confirmed jobs organised in one place",
-      "Zero commission – customers book directly with you",
+      "Share your business profile and services with customers through one link",
+      "Create personalised, itemised quotes using existing services or custom items",
+      "Send professional quotes directly to customers and let them accept online",
+      "Keep customers, quotes and confirmed bookings organised in one place",
     ],
     featured: true,
   },
@@ -69,7 +69,7 @@ export default function Comparison() {
                       <span
                         className={cn(
                           !item.featured && "text-muted-foreground",
-                          "text-sm font-medium tracking-wide",
+                          "text-sm",
                         )}
                       >
                         {feature}
