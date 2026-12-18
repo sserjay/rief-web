@@ -10,6 +10,7 @@ export default function Hero() {
       id="overview"
       className="pt-32 pb-16 lg:pt-0 lg:pb-0 relative isolate overflow-hidden"
     >
+      {/* Background grid */}
       <div
         aria-hidden="true"
         className="pointer-events-none absolute inset-0 -z-10 bg-[radial-gradient(currentColor_1px,transparent_1px)] bg-size-[25px_25px] text-foreground/25 mask-[radial-gradient(ellipse_80%_70%_at_50%_40%,black,transparent)]"
