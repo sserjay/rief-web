@@ -68,69 +68,76 @@ export default function Pricing() {
             <div
               key={plan.name}
               className={cn(
-                "relative flex flex-col h-full p-4 sm:p-8 rounded-2xl border bg-card shadow",
-                plan.featured && "border-primary/80",
+                "group relative flex h-full flex-col overflow-hidden p-4 sm:p-8 rounded-2xl border bg-card shadow",
+                "transition-all duration-300 hover:-translate-y-1 hover:shadow-md",
+                plan.featured ? "border-primary/80" : "hover:border-primary/40",
               )}
             >
-              {plan.featured && (
-                <span className="absolute -top-3 left-1/2 -translate-x-1/2 bg-primary text-primary-foreground text-xs font-semibold px-3 py-1 rounded-full whitespace-nowrap">
-                  Most popular
-                </span>
-              )}
+              {/* Decorative background */}
+              <div className="pointer-events-none absolute -right-64 -top-64 size-125 rounded-full bg-primary/5 blur-[100px] transition-all duration-700 group-hover:bg-primary/10" />
 
-              <div className="mb-4">
-                <h3 className="text-2xl font-semibold mb-2">{plan.name}</h3>
+              {/* Card content */}
+              <div className="relative flex h-full flex-col">
+                {plan.featured && (
+                  <span className="absolute -top-3 left-1/2 -translate-x-1/2 bg-primary text-primary-foreground text-xs font-semibold px-3 py-1 rounded-full whitespace-nowrap">
+                    Most popular
+                  </span>
+                )}
 
-                <p className="text-sm text-muted-foreground">
-                  {plan.description}
-                </p>
-              </div>
+                <div className="mb-4">
+                  <h3 className="text-2xl font-semibold mb-2">{plan.name}</h3>
 
-              <div className="mb-4">
-                <span className="text-4xl font-bold tracking-tight">
-                  {plan.priceLabel}
-                </span>
+                  <p className="text-sm text-muted-foreground">
+                    {plan.description}
+                  </p>
+                </div>
 
-                <span className="text-sm text-muted-foreground ml-2">
-                  {plan.period}
-                </span>
-              </div>
+                <div className="mb-4">
+                  <span className="text-4xl font-bold tracking-tight">
+                    {plan.priceLabel}
+                  </span>
 
-              <div className="border-t pt-4 mb-4">
-                <p className="text-sm font-medium mb-4">What&apos;s included</p>
+                  <span className="text-sm text-muted-foreground ml-2">
+                    {plan.period}
+                  </span>
+                </div>
 
-                <ul className="space-y-3">
-                  {plan.features.map((feature) => (
-                    <li
-                      key={feature}
-                      className={cn(
-                        "flex items-start gap-2 text-sm",
-                        plan.featured
-                          ? "text-foreground"
-                          : "text-muted-foreground",
-                      )}
-                    >
-                      <Check
+                <div className="border-t pt-4 mb-4">
+                  <p className="font-medium mb-4">What&apos;s included</p>
+
+                  <ul className="space-y-3">
+                    {plan.features.map((feature) => (
+                      <li
+                        key={feature}
                         className={cn(
-                          "size-4 shrink-0 mt-0.5",
+                          "flex items-start gap-2 text-sm",
                           plan.featured
-                            ? "text-primary"
+                            ? "text-foreground"
                             : "text-muted-foreground",
                         )}
-                      />
-                      {feature}
-                    </li>
-                  ))}
-                </ul>
-              </div>
+                      >
+                        <Check
+                          className={cn(
+                            "size-5 shrink-0 p-0.5 rounded-full border",
+                            plan.featured
+                              ? "text-primary bg-primary/10"
+                              : "text-muted-foreground bg-accent/10",
+                          )}
+                        />
+                        {feature}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
 
-              <Button
-                className="w-full mt-auto"
-                size="lg"
-                variant={plan.featured ? "default" : "outline"}
-              >
-                {plan.cta}
-              </Button>
+                <Button
+                  className="w-full mt-auto"
+                  size="lg"
+                  variant={plan.featured ? "default" : "outline"}
+                >
+                  {plan.cta}
+                </Button>
+              </div>
             </div>
           ))}
         </div>
