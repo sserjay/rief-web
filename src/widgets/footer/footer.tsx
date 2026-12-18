@@ -44,7 +44,7 @@ export default function Footer() {
         </div>
 
         <div className="flex items-center justify-between gap-4 border-t py-4">
-          <p className="text-sm font-medium tracking-wide text-muted-foreground">
+          <p className="text-sm text-muted-foreground">
             © 2027 Rief. All rights reserved.
           </p>
 
