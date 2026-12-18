@@ -74,18 +74,20 @@ export default function Pricing() {
               )}
             >
               {/* Decorative background */}
-              <div className="pointer-events-none absolute -right-64 -top-64 size-125 rounded-full bg-primary/5 blur-[100px] transition-all duration-700 group-hover:bg-primary/10" />
+              <div className="pointer-events-none absolute -left-48 -top-48 size-96 rounded-full bg-primary/5 blur-[100px] transition-all duration-700 group-hover:bg-primary/10" />
 
               {/* Card content */}
               <div className="relative flex h-full flex-col">
-                {plan.featured && (
-                  <span className="absolute -top-3 left-1/2 -translate-x-1/2 bg-primary text-primary-foreground text-xs font-semibold px-3 py-1 rounded-full whitespace-nowrap">
-                    Most popular
-                  </span>
-                )}
-
                 <div className="mb-4">
-                  <h3 className="text-2xl font-semibold mb-2">{plan.name}</h3>
+                  <div className="flex items-center justify-between gap-2 mb-2">
+                    <h3 className="text-2xl font-semibold">{plan.name}</h3>
+
+                    {plan.featured && (
+                      <span className="rounded-sm bg-accent px-3 py-1 text-xs font-semibold text-primary whitespace-nowrap">
+                        Most popular
+                      </span>
+                    )}
+                  </div>
 
                   <p className="text-sm text-muted-foreground">
                     {plan.description}

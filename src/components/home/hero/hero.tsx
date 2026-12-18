@@ -18,7 +18,7 @@ export default function Hero() {
       <Container>
         <div className="min-h-screen grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
           <div className="w-full">
-            <h1 className="text-5xl lg:text-6xl xl:text-7xl font-bold tracking-tight mb-4">
+            <h1 className="text-5xl lg:text-6xl xl:text-7xl font-bold tracking-tight leading-tight mb-4">
               Add a service. Share the quote. Get booked.
             </h1>
 
