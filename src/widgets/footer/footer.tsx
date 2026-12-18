@@ -8,18 +8,18 @@ export default function Footer() {
   return (
     <footer className="overflow-hidden border-t bg-sidebar">
       <Container>
-        <div className="grid gap-12 py-10 sm:py-12 lg:grid-cols-[1fr_auto] lg:gap-24">
+        <div className="grid gap-8 py-8 sm:py-16 lg:grid-cols-[1fr_auto]">
           <div className="max-w-md space-y-4">
             <Logo />
 
             <p className="max-w-xl leading-6 text-muted-foreground">
-              Mobile-first quoting and booking for service businesses. Set up
-              your services, share your link, send professional quotes, and get
-              booked.
+              Simple tools for service businesses to showcase services, create
+              professional quotes and turn customer enquiries into confirmed
+              bookings.
             </p>
           </div>
 
-          <nav className="grid gap-x-10 gap-y-8 sm:grid-cols-3 sm:gap-x-12 lg:gap-x-16">
+          <nav className="grid sm:grid-cols-3 gap-8 md:gap-16 xl:gap-24">
             {FOOTER_DATA.map((list) => (
               <div key={list.label}>
                 <h3 className="mb-4 text-sm font-semibold text-foreground">
