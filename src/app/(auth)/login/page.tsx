@@ -4,10 +4,10 @@ import Link from "next/link";
 export default function LoginPage() {
   return (
     <div className="flex flex-col w-full max-w-lg justify-center gap-4 bg-card p-4 md:p-6 xl:p-8 rounded-xl border shadow">
-      <div className="space-y-2 text-center">
-        <h1 className="text-2xl font-semibold tracking-tight">Welcome Back</h1>
+      <div className="space-y-2">
+        <h1 className="text-2xl font-semibold tracking-tight">Welcome back.</h1>
         <p className="text-sm text-muted-foreground">
-          Sign in to your Rief account
+          Pick up where you left off and keep your business moving.
         </p>
       </div>
 

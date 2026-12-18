@@ -7,7 +7,7 @@ import Link from "next/link";
 
 export default function SiteHeader() {
   return (
-    <header className="fixed inset-x-0 top-0 z-50 w-full border-b bg-background/90 backdrop-blur-xl">
+    <header className="fixed inset-x-0 top-0 z-50 w-full border-b bg-background/80 backdrop-blur-lg">
       <Container>
         <div className="flex h-16 items-center justify-between">
           <div className="flex items-center gap-8">

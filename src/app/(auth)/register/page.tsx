@@ -4,12 +4,12 @@ import Link from "next/link";
 export default function RegisterPage() {
   return (
     <div className="flex flex-col w-full max-w-lg justify-center gap-4 bg-card p-4 md:p-6 xl:p-8 rounded-xl border shadow">
-      <div className="space-y-2 text-center">
+      <div className="space-y-2">
         <h1 className="text-2xl font-semibold tracking-tight">
-          Create your Rief account
+          Start with Rief.
         </h1>
         <p className="text-sm text-muted-foreground">
-          No credit card required. Set up your business in a few minutes.
+          Create your account and get your business ready for its next booking.
         </p>
       </div>
 
